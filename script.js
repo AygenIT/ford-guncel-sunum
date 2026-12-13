@@ -556,6 +556,7 @@ document.dispatchEvent(new CustomEvent("presentation:slidechange",{detail:{index
 function navigate(index,useCurtain=true){
 if(!busy&&Math.abs(index-current)===1&&typeof window.aycubeStep==="function"&&window.aycubeStep(index-current))return;
 if(!busy&&Math.abs(index-current)===1&&typeof window.specialStep==="function"&&window.specialStep(index-current))return;
+if(!busy&&Math.abs(index-current)===1&&typeof window.projectsStep==="function"&&window.projectsStep(index-current))return;
 const next=Math.max(0,Math.min(index,slides.length-1));if(next===current||busy)return;
 const transitionRequest=new CustomEvent("presentation:slidewillchange",{detail:{index:next,from:current},cancelable:true});
 if(!document.dispatchEvent(transitionRequest)){commitSlide(next);scheduleAdjacentWarmup(current);return}

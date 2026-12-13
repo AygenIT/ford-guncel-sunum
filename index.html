@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="aycube-slide.css?v=ab0a4a76a9" />
   <link rel="stylesheet" href="isbirligi-slide.css?v=d0c47fd8fc" />
   <link rel="stylesheet" href="ozel-projeler-slide.css?v=f71a7c01ec" />
+  <link rel="stylesheet" href="projeler-akis-slide.css?v=32992c10f9" />
   <link rel="stylesheet" href="supalan-3d.css?v=bf55ef9bf3" />
 </head>
 <body>
@@ -313,36 +314,247 @@
         </div>
       </section>
 
-      <section class="slide slide-projects" data-title-tr="Ford Otosan'a Özel Projelerimiz" data-title-en="Our Projects Tailored for Ford Otosan">
-        <div class="content-wide">
-          <div class="heading-row compact-heading" data-reveal="up">
-            <div><p class="kicker" data-tr="AYCUBE & PROJELER" data-en="AYCUBE & PROJECTS">AYCUBE & PROJELER</p><h2 data-tr="29 Proje ile gümrükte dijitalleşme" data-en="Digitalising customs with 29 projects">29 Proje ile gümrükte dijitalleşme</h2></div>
-            <div class="aycube-lockup"><img src="assets/aycube.png" alt="Aycube" /></div>
-          </div>
-          <div class="projects-layout">
-            <div class="project-gallery" data-reveal="up">
-              <button class="project-card project-card-large tone-customs" data-project="customs" type="button" aria-haspopup="dialog" aria-controls="projectSolutionModal">
-                <div class="project-card-content"><div class="project-card-heading"><strong data-tr="Gümrük & Takip" data-en="Customs & Tracking">Gümrük & Takip</strong><span class="project-card-count"><b>12</b><small data-tr="proje" data-en="projects">proje</small></span></div><small data-tr="12 ayrı proje ile beyan, evrak ve süre risklerini tek merkezden yöneten operasyon görünümü" data-en="An operational view managing declaration, document and deadline risks through 12 distinct projects">12 ayrı proje ile beyan, evrak ve süre risklerini tek merkezden yöneten operasyon görünümü</small></div>
-                <b class="project-card-open"><i aria-hidden="true">↗</i></b>
-              </button>
-              <button class="project-card tone-integration" data-project="integration" type="button" aria-haspopup="dialog" aria-controls="integrationSolutionModal">
-                <div class="project-card-content"><div class="project-card-heading"><strong data-tr="Entegrasyon & Veri" data-en="Integration & Data">Entegrasyon & Veri</strong><span class="project-card-count"><b>6</b><small data-tr="proje" data-en="projects">proje</small></span></div><small data-tr="İthalat, ihracat, arşiv, banka, GTB ve GET-APP entegrasyonlarını tek çözüm kartında görüntüle" data-en="Explore import, export, archive, banking, GTB and GET-APP integrations in one solution card">İthalat, ihracat, arşiv, banka, GTB ve GET-APP entegrasyonlarını tek çözüm kartında görüntüle</small></div>
-                <b class="project-card-open"><i aria-hidden="true">↗</i></b>
-              </button>
-              <button class="project-card tone-automation" data-project="automation" type="button" aria-haspopup="dialog" aria-controls="rpaSolutionModal">
-                <div class="project-card-content"><div class="project-card-heading"><strong>RPA & OCR</strong><span class="project-card-count"><b>4</b><small data-tr="proje" data-en="projects">proje</small></span></div><small data-tr="BerkBOT ürününü ve onunla geliştirilen otomasyon projelerini tek çözüm kartında görüntüle" data-en="Explore the BerkBOT product and the automation projects built with it in one solution card">BerkBOT ürününü ve onunla geliştirilen otomasyon projelerini tek çözüm kartında görüntüle</small></div>
-                <b class="project-card-open"><i aria-hidden="true">↗</i></b>
-              </button>
-              <button class="project-card tone-finance" data-project="finance" type="button" aria-haspopup="dialog" aria-controls="projectSolutionModal">
-                <div class="project-card-content"><div class="project-card-heading"><strong data-tr="Finans & Komisyon" data-en="Finance & Commission">Finans & Komisyon</strong><span class="project-card-count"><b>4</b><small data-tr="proje" data-en="projects">proje</small></span></div><small data-tr="Dört proje ile finansal kontrol, ödeme görünürlüğü ve otomatik gönderim akışları" data-en="Four projects providing financial control, payment visibility and automated delivery flows">Dört proje ile finansal kontrol, ödeme görünürlüğü ve otomatik gönderim akışları</small></div>
-                <b class="project-card-open"><i aria-hidden="true">↗</i></b>
-              </button>
-              <button class="project-card tone-archive" data-project="archive" type="button" aria-haspopup="dialog" aria-controls="projectSolutionModal">
-                <div class="project-card-content"><div class="project-card-heading"><strong data-tr="Arşiv & Doküman" data-en="Archive & Document">Arşiv & Doküman</strong><span class="project-card-count"><b>3</b><small data-tr="proje" data-en="projects">proje</small></span></div><small data-tr="Üç proje ile evrak arama süresini kısaltan, denetlenebilir doküman hafızası" data-en="Auditable document memory that reduces document search time through three projects">Üç proje ile evrak arama süresini kısaltan, denetlenebilir doküman hafızası</small></div>
-                <b class="project-card-open"><i aria-hidden="true">↗</i></b>
-              </button>
+      <section class="slide slide-prx" data-title-tr="Ford Otosan'a Özel Projelerimiz" data-title-en="Our Projects Tailored for Ford Otosan" aria-roledescription="5 adımlı slayt">
+        <div class="prx-stage" id="prxStage" data-step="0">
+          <div class="prx-glow" aria-hidden="true"><i></i><i></i></div>
+          <header class="prx-head">
+            <p class="prx-kicker" data-tr="FORD OTOSAN'A ÖZEL PROJELERİMİZ" data-en="OUR PROJECTS FOR FORD OTOSAN">FORD OTOSAN'A ÖZEL PROJELERİMİZ</p>
+            <h2 class="prx-title" data-tr="29 proje ile gümrükte dijitalleşme" data-en="Digitalising customs with 29 projects">29 proje ile gümrükte dijitalleşme</h2>
+          </header>
+
+          <div class="prx-meter" aria-live="polite">
+            <div class="prx-ring">
+              <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="prx-ring-bg" cx="60" cy="60" r="52"/><circle class="prx-ring-fg" cx="60" cy="60" r="52"/></svg>
+              <strong class="prx-total">0</strong>
+              <span class="prx-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+            <div class="prx-meter-copy">
+              <span class="prx-brand"><img src="assets/aycube-2026.png" alt="" />AYCUBE</span>
+              <p><b class="prx-total-of">0</b> <span data-tr="/ 29 proje" data-en="/ 29 projects">/ 29 proje</span></p>
+              <small class="prx-meter-note" data-tr="Ford Otosan için hayata geçti" data-en="delivered for Ford Otosan">Ford Otosan için hayata geçti</small>
             </div>
           </div>
+
+          <div class="prx-copy">
+            <article class="prx-text" data-k="1" style="--c:#1f6bd8">
+              <div class="prx-top"><span class="prx-num">1</span><span class="prx-count"><b>12</b><small data-tr="proje" data-en="projects">proje</small></span></div>
+              <p class="prx-eyebrow" data-tr="BEYAN · EVRAK · SÜRE" data-en="DECLARATION · DOCUMENT · DEADLINE">BEYAN · EVRAK · SÜRE</p>
+              <h3 data-tr="Gümrük & Takip" data-en="Customs & Tracking">Gümrük & Takip</h3>
+              <p class="prx-sum" data-tr="Beyan, evrak, süre ve geçici rejim risklerini 12 proje ile tek platformdan yönetiyoruz." data-en="We manage declaration, document, deadline and temporary-regime risks from one platform with 12 projects.">Beyan, evrak, süre ve geçici rejim risklerini 12 proje ile tek platformdan yönetiyoruz.</p>
+              <ul>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Beyanname durumu ve tescil anlık izlenir" data-en="Declaration status and registration tracked live">Beyanname durumu ve tescil anlık izlenir</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Geçici ithalat süre riskleri önceden görünür" data-en="Temporary import deadline risks are visible early">Geçici ithalat süre riskleri önceden görünür</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Ford'a özel 14 Aycube BI ile yönetim görünümü" data-en="Management view with 14 Ford-specific Aycube BIs">Ford'a özel 14 Aycube BI ile yönetim görünümü</span></li>
+              </ul>
+            </article>
+            <article class="prx-text" data-k="2" style="--c:#0f9fb3">
+              <div class="prx-top"><span class="prx-num">2</span><span class="prx-count"><b>6</b><small data-tr="proje" data-en="projects">proje</small></span></div>
+              <p class="prx-eyebrow" data-tr="SİSTEMLER ARASI VERİ" data-en="DATA ACROSS SYSTEMS">SİSTEMLER ARASI VERİ</p>
+              <h3 data-tr="Entegrasyon & Veri" data-en="Integration & Data">Entegrasyon & Veri</h3>
+              <p class="prx-sum" data-tr="İthalat, ihracat, arşiv, banka, GTB ve GET-APP verisini Ford kurallarıyla tek omurgada birleştiriyoruz." data-en="We combine import, export, archive, bank, GTB and GET-APP data in one backbone with Ford’s rules.">İthalat, ihracat, arşiv, banka, GTB ve GET-APP verisini Ford kurallarıyla tek omurgada birleştiriyoruz.</p>
+              <ul>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Manuel veri girişi azalır" data-en="Manual data entry decreases">Manuel veri girişi azalır</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Alan doğruluğu ve veri kalitesi artar" data-en="Field accuracy and data quality increase">Alan doğruluğu ve veri kalitesi artar</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Ekipler aynı güncel veriyle çalışır" data-en="Teams work with the same current data">Ekipler aynı güncel veriyle çalışır</span></li>
+              </ul>
+            </article>
+            <article class="prx-text" data-k="3" style="--c:#6a4fd6">
+              <div class="prx-top"><span class="prx-num">3</span><span class="prx-count"><b>4</b><small data-tr="proje" data-en="projects">proje</small></span></div>
+              <p class="prx-eyebrow" data-tr="BERKBOT · OTOMASYON" data-en="BERKBOT · AUTOMATION">BERKBOT · OTOMASYON</p>
+              <h3>RPA & OCR</h3>
+              <p class="prx-sum" data-tr="Tekrarlı portal ve belge işlerini BerkBOT ile robotlaştırıyor; faturaları okuyup doğru dosyaya bağlıyoruz." data-en="BerkBOT robotises repetitive portal and document work; invoices are read and linked to the right file.">Tekrarlı portal ve belge işlerini BerkBOT ile robotlaştırıyor; faturaları okuyup doğru dosyaya bağlıyoruz.</p>
+              <ul>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Tekrarlı iş yükü azalır" data-en="Repetitive workload decreases">Tekrarlı iş yükü azalır</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Belge ayrıştırma süresi kısalır" data-en="Document separation time is shortened">Belge ayrıştırma süresi kısalır</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Fatura karışıklığı ve kullanıcı hataları düşer" data-en="Invoice mix-ups and user errors decline">Fatura karışıklığı ve kullanıcı hataları düşer</span></li>
+              </ul>
+            </article>
+            <article class="prx-text" data-k="4" style="--c:#14935c">
+              <div class="prx-top"><span class="prx-num">4</span><span class="prx-count"><b>4</b><small data-tr="proje" data-en="projects">proje</small></span></div>
+              <p class="prx-eyebrow" data-tr="FATURA · VERGİ · BANKA" data-en="INVOICE · TAX · BANK">FATURA · VERGİ · BANKA</p>
+              <h3 data-tr="Finans & Komisyon" data-en="Finance & Commission">Finans & Komisyon</h3>
+              <p class="prx-sum" data-tr="Vergi, faturalama, beyanname görüntüsü ve ekstre gönderiminde finansal görünürlük ve denetlenebilir kontrol sağlıyoruz." data-en="We provide financial visibility and auditable control across tax, billing, declaration images and statements.">Vergi, faturalama, beyanname görüntüsü ve ekstre gönderiminde finansal görünürlük ve denetlenebilir kontrol sağlıyoruz.</p>
+              <ul>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Ay sonu faturalama süresi kısalır" data-en="Month-end billing time is shortened">Ay sonu faturalama süresi kısalır</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Banka gönderimleri izlenebilir hâle gelir" data-en="Bank deliveries become traceable">Banka gönderimleri izlenebilir hâle gelir</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Hatalı veya eksik ödeme riski azalır" data-en="Incorrect or incomplete payment risk decreases">Hatalı veya eksik ödeme riski azalır</span></li>
+              </ul>
+            </article>
+            <article class="prx-text" data-k="5" style="--c:#d9831a">
+              <div class="prx-top"><span class="prx-num">5</span><span class="prx-count"><b>3</b><small data-tr="proje" data-en="projects">proje</small></span></div>
+              <p class="prx-eyebrow" data-tr="EVRAK HAFIZASI" data-en="DOCUMENT MEMORY">EVRAK HAFIZASI</p>
+              <h3 data-tr="Arşiv & Doküman" data-en="Archive & Document">Arşiv & Doküman</h3>
+              <p class="prx-sum" data-tr="Ford'un evrak hafızasını standartlaştırıyor, arama süresini kısaltıyor ve denetime her an hazır tutuyoruz." data-en="We standardise Ford’s document memory, shorten search time and keep it audit-ready at all times.">Ford'un evrak hafızasını standartlaştırıyor, arama süresini kısaltıyor ve denetime her an hazır tutuyoruz.</p>
+              <ul>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Belge arama süresi kısalır" data-en="Document search time is shortened">Belge arama süresi kısalır</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Yetki ve işlem loglarıyla izlenebilir erişim" data-en="Traceable access with permissions and logs">Yetki ve işlem loglarıyla izlenebilir erişim</span></li>
+                <li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><span data-tr="Toplu evrak talepleri tek adımda karşılanır" data-en="Bulk document requests are met in one step">Toplu evrak talepleri tek adımda karşılanır</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="prx-visual">
+            <!-- 1 · Gümrük & Takip -->
+            <div class="prx-scene prx-s1" data-k="1" style="--c:#1f6bd8">
+              <div class="p1-doc">
+                <small data-tr="BEYANNAME" data-en="DECLARATION">BEYANNAME</small>
+                <b>26341300IM00012345</b>
+                <i></i><i></i><i></i><i></i><i></i>
+                <span class="p1-stamp" data-tr="TESCİL EDİLDİ" data-en="REGISTERED">TESCİL EDİLDİ</span>
+              </div>
+              <ol class="p1-flow">
+                <li><span></span><div><strong data-tr="Beyanname hazırlandı" data-en="Declaration prepared">Beyanname hazırlandı</strong><small data-tr="Evrak kontrolü tamam" data-en="Document check complete">Evrak kontrolü tamam</small></div><em>09:12</em></li>
+                <li><span></span><div><strong data-tr="Tescil kontrolü" data-en="Registration check">Tescil kontrolü</strong><small data-tr="Gümrük sistemiyle eşleşti" data-en="Matched with the customs system">Gümrük sistemiyle eşleşti</small></div><em>09:18</em></li>
+                <li><span></span><div><strong data-tr="Kapı bildirimi" data-en="Gate notification">Kapı bildirimi</strong><small data-tr="Araç girişi kayda alındı" data-en="Vehicle entry recorded">Araç girişi kayda alındı</small></div><em>09:42</em></li>
+                <li><span></span><div><strong data-tr="Süre takibi" data-en="Deadline tracking">Süre takibi</strong><small data-tr="Geçici ithalat · risk yok" data-en="Temporary import · no risk">Geçici ithalat · risk yok</small></div><em>✓</em></li>
+                <i class="p1-rail"><b></b></i>
+              </ol>
+              <div class="prx-chips p1-chips">
+                <p data-tr="BU BAŞLIKTAKİ 12 PROJE" data-en="12 PROJECTS UNDER THIS HEADING">BU BAŞLIKTAKİ 12 PROJE</p>
+                <div>
+                  <span data-tr="Geçici İthalat Takip" data-en="Temporary Import Tracking">Geçici İthalat Takip</span>
+                  <span data-tr="İthalat Beyanname Raporu" data-en="Import Declaration Report">İthalat Beyanname Raporu</span>
+                  <span data-tr="İthalat Beyanname Raporu Detaylı" data-en="Detailed Import Declaration Report">İthalat Beyanname Raporu Detaylı</span>
+                  <span data-tr="İhracat Beyanname Raporu" data-en="Export Declaration Report">İhracat Beyanname Raporu</span>
+                  <span data-tr="İhracat Beyanname Raporu Detaylı" data-en="Detailed Export Declaration Report">İhracat Beyanname Raporu Detaylı</span>
+                  <span data-tr="Beyanname Durum Bilgisi" data-en="Declaration Status Information">Beyanname Durum Bilgisi</span>
+                  <span data-tr="Beyanname Tescil Kontrolü" data-en="Declaration Registration Check">Beyanname Tescil Kontrolü</span>
+                  <span data-tr="Yedek Parça Dekont ve Beyanname Görüntüsü" data-en="Spare-Part Receipt and Declaration Image">Yedek Parça Dekont ve Beyanname Görüntüsü</span>
+                  <span data-tr="Bankaya Gönderilen Beyanname Görüntüsü" data-en="Declaration Image Sent to the Bank">Bankaya Gönderilen Beyanname Görüntüsü</span>
+                  <span data-tr="Ford'a Özel Aycube BI'lar · 14 BI" data-en="Ford-Specific Aycube BI · 14 dashboards">Ford'a Özel Aycube BI'lar · 14 BI</span>
+                  <span data-tr="Kapı Bildirimleri" data-en="Gate Notifications">Kapı Bildirimleri</span>
+                  <span data-tr="Beyanname Durum Bilgileri" data-en="Declaration Status Details">Beyanname Durum Bilgileri</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2 · Entegrasyon & Veri -->
+            <div class="prx-scene prx-s2" data-k="2" style="--c:#0f9fb3">
+              <svg class="p2-wires" viewBox="0 0 750 570" aria-hidden="true">
+                <path id="p2w1" d="M236 70 C300 70 300 285 352 285"/>
+                <path id="p2w2" d="M236 155 C300 155 300 285 352 285"/>
+                <path id="p2w3" d="M236 240 C300 240 300 285 352 285"/>
+                <path id="p2w4" d="M236 330 C300 330 300 285 352 285"/>
+                <path id="p2w5" d="M236 415 C300 415 300 285 352 285"/>
+                <path id="p2w6" d="M236 500 C300 500 300 285 352 285"/>
+                <path id="p2w7" class="p2-out" d="M528 285 L592 285"/>
+                <circle r="6"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite"><mpath href="#p2w1"/></animateMotion></circle>
+                <circle r="6"><animateMotion dur="2.4s" begin=".4s" repeatCount="indefinite"><mpath href="#p2w2"/></animateMotion></circle>
+                <circle r="6"><animateMotion dur="2.4s" begin=".8s" repeatCount="indefinite"><mpath href="#p2w3"/></animateMotion></circle>
+                <circle r="6"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite"><mpath href="#p2w4"/></animateMotion></circle>
+                <circle r="6"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite"><mpath href="#p2w5"/></animateMotion></circle>
+                <circle r="6"><animateMotion dur="2.4s" begin="2s" repeatCount="indefinite"><mpath href="#p2w6"/></animateMotion></circle>
+                <circle r="7" class="p2-out-dot"><animateMotion dur=".9s" begin="0s" repeatCount="indefinite"><mpath href="#p2w7"/></animateMotion></circle>
+              </svg>
+              <ul class="p2-sources">
+                <li style="--i:0;top:42px"><img src="assets/icons/import-v14.svg" alt="" /><div><strong data-tr="İthalat" data-en="Import">İthalat</strong><small data-tr="entegrasyonu" data-en="integration">entegrasyonu</small></div></li>
+                <li style="--i:1;top:127px"><img src="assets/icons/export-v14.svg" alt="" /><div><strong data-tr="İhracat" data-en="Export">İhracat</strong><small data-tr="entegrasyonu" data-en="integration">entegrasyonu</small></div></li>
+                <li style="--i:2;top:212px"><img src="assets/icons/archive-v14.svg" alt="" /><div><strong data-tr="Arşiv" data-en="Archive">Arşiv</strong><small data-tr="entegrasyonu" data-en="integration">entegrasyonu</small></div></li>
+                <li style="--i:3;top:302px"><img src="assets/icons/bank-v14.svg" alt="" /><div><strong data-tr="Banka" data-en="Bank">Banka</strong><small data-tr="entegrasyonu" data-en="integration">entegrasyonu</small></div></li>
+                <li style="--i:4;top:387px"><img src="assets/icons/backbone-v14.svg" alt="" /><div><strong>GTB</strong><small data-tr="entegrasyonu" data-en="integration">entegrasyonu</small></div></li>
+                <li style="--i:5;top:472px"><img src="assets/icons/field-v14.svg" alt="" /><div><strong>GET-APP</strong><small data-tr="entegrasyonu" data-en="integration">entegrasyonu</small></div></li>
+              </ul>
+              <div class="p2-hub"><i></i><i></i><span><img src="assets/aycube-2026.png" alt="AYCUBE" /></span><small data-tr="TEK VERİ OMURGASI" data-en="ONE DATA BACKBONE">TEK VERİ OMURGASI</small></div>
+              <div class="p2-ford"><img src="assets/ford-oval.png" alt="Ford" /><strong>Ford Otosan</strong><small data-tr="güncel veri" data-en="live data">güncel veri</small></div>
+            </div>
+
+            <!-- 3 · RPA & OCR -->
+            <div class="prx-scene prx-s3" data-k="3" style="--c:#6a4fd6">
+              <div class="p3-bot"><img src="assets/berkbot-mark.png" alt="" /><strong>BerkBOT</strong><span><i></i><em data-tr="Çalışıyor" data-en="Running">Çalışıyor</em></span></div>
+              <div class="p3-invoice">
+                <small data-tr="FATURA" data-en="INVOICE">FATURA</small>
+                <p style="--d:1.1s"><span data-tr="Fatura No" data-en="Invoice No">Fatura No</span><b></b></p>
+                <p style="--d:1.45s"><span data-tr="Firma" data-en="Company">Firma</span><b></b></p>
+                <p style="--d:1.8s"><span data-tr="Tutar" data-en="Amount">Tutar</span><b></b></p>
+                <p style="--d:2.15s"><span>GTİP</span><b></b></p>
+                <i class="p3-beam"></i>
+              </div>
+              <div class="p3-arrows" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="p3-form">
+                <small data-tr="AYCUBE · FATURA EKRANI" data-en="AYCUBE · INVOICE SCREEN">AYCUBE · FATURA EKRANI</small>
+                <p style="--d:1.3s"><span data-tr="Fatura No" data-en="Invoice No">Fatura No</span><b>FRD-2026-04817</b><em>✓</em></p>
+                <p style="--d:1.65s"><span data-tr="Firma" data-en="Company">Firma</span><b>Ford Otosan</b><em>✓</em></p>
+                <p style="--d:2s"><span data-tr="Tutar" data-en="Amount">Tutar</span><b>482.150,00 TRY</b><em>✓</em></p>
+                <p style="--d:2.35s"><span data-tr="Dosya" data-en="File">Dosya</span><b data-tr="Eşleşti" data-en="Matched">Eşleşti</b><em>✓</em></p>
+                <p class="p3-guard" style="--d:2.9s"><span data-tr="0910 tekrar kontrolü" data-en="0910 duplicate check">0910 tekrar kontrolü</span><b data-tr="Temiz" data-en="Clear">Temiz</b><em>✓</em></p>
+              </div>
+              <div class="prx-chips p3-chips">
+                <p data-tr="BU BAŞLIKTAKİ 4 PROJE" data-en="4 PROJECTS UNDER THIS HEADING">BU BAŞLIKTAKİ 4 PROJE</p>
+                <div>
+                  <span data-tr="TAREKS İşlemlerinin RPA ile Yapılması" data-en="TAREKS Operations through RPA">TAREKS İşlemlerinin RPA ile Yapılması</span>
+                  <span data-tr="Ford Fatura OCR" data-en="Ford Invoice OCR">Ford Fatura OCR</span>
+                  <span data-tr="Ford Faturalarında 0910 Tekrarının Önlenmesi" data-en="Preventing Repeated 0910 on Ford Invoices">Ford Faturalarında 0910 Tekrarının Önlenmesi</span>
+                  <span data-tr="Ford Dosyalarının Otomatik Fatura Ekranına Gelmesi" data-en="Ford Files Arriving Automatically on the Invoice Screen">Ford Dosyalarının Otomatik Fatura Ekranına Gelmesi</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4 · Finans & Komisyon -->
+            <div class="prx-scene prx-s4" data-k="4" style="--c:#14935c">
+              <div class="p4-pile">
+                <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i>
+                <div class="p4-merged"><small data-tr="TOPLU FATURA" data-en="BULK INVOICE">TOPLU FATURA</small><strong>5 → 1</strong></div>
+              </div>
+              <div class="p4-track"><span class="p4-env"></span></div>
+              <div class="p4-bank">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 24 32 10l24 14z"/><path d="M14 28v20M25 28v20M39 28v20M50 28v20M8 52h48"/></svg>
+                <strong data-tr="Banka" data-en="Bank">Banka</strong>
+                <em>✓</em>
+              </div>
+              <div class="p4-ledger">
+                <p style="--d:2.6s"><span data-tr="Beyanname görüntüsü → Banka" data-en="Declaration image → Bank">Beyanname görüntüsü → Banka</span><b data-tr="Gönderildi" data-en="Sent">Gönderildi</b></p>
+                <p style="--d:3s"><span data-tr="Vergi talebi" data-en="Tax request">Vergi talebi</span><b data-tr="Oluşturuldu" data-en="Created">Oluşturuldu</b></p>
+                <p style="--d:3.4s"><span data-tr="Aylık ekstre" data-en="Monthly statement">Aylık ekstre</span><b data-tr="Otomatik gönderildi" data-en="Sent automatically">Otomatik gönderildi</b></p>
+              </div>
+              <div class="prx-chips p4-chips">
+                <p data-tr="BU BAŞLIKTAKİ 4 PROJE" data-en="4 PROJECTS UNDER THIS HEADING">BU BAŞLIKTAKİ 4 PROJE</p>
+                <div>
+                  <span data-tr="Bankaya Gönderilen Beyanname Görüntüsü" data-en="Declaration Image Sent to the Bank">Bankaya Gönderilen Beyanname Görüntüsü</span>
+                  <span data-tr="Toplu Fatura" data-en="Bulk Billing">Toplu Fatura</span>
+                  <span data-tr="Vergi Talep" data-en="Tax Request">Vergi Talep</span>
+                  <span data-tr="Ekstre Gönderiminin Otomatize Edilmesi" data-en="Automated Statement Delivery">Ekstre Gönderiminin Otomatize Edilmesi</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5 · Arşiv & Doküman -->
+            <div class="prx-scene prx-s5" data-k="5" style="--c:#d9831a">
+              <div class="p5-grid">
+                <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i>
+                <i style="--i:4"></i><i style="--i:5"></i><i class="is-hit" style="--i:6"></i><i style="--i:7"></i>
+                <i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i>
+                <span class="p5-lens" aria-hidden="true"></span>
+              </div>
+              <div class="p5-result">
+                <small data-tr="TOPLU EVRAK TALEBİ" data-en="BULK DOCUMENT REQUEST">TOPLU EVRAK TALEBİ</small>
+                <strong data-tr="12 evrak hazır" data-en="12 documents ready">12 evrak hazır</strong>
+                <span class="p5-bar"><i></i></span>
+                <ul>
+                  <li style="--d:2.7s" data-tr="Fatura" data-en="Invoice">Fatura</li>
+                  <li style="--d:2.95s" data-tr="Konşimento" data-en="Bill of lading">Konşimento</li>
+                  <li style="--d:3.2s" data-tr="Menşe belgesi" data-en="Certificate of origin">Menşe belgesi</li>
+                </ul>
+                <em data-tr="Yetkili erişim · log kaydı" data-en="Authorised access · logged">Yetkili erişim · log kaydı</em>
+              </div>
+              <div class="prx-chips p5-chips">
+                <p data-tr="BU BAŞLIKTAKİ 3 PROJE" data-en="3 PROJECTS UNDER THIS HEADING">BU BAŞLIKTAKİ 3 PROJE</p>
+                <div>
+                  <span data-tr="Arşiv Fihrist" data-en="Archive Index">Arşiv Fihrist</span>
+                  <span data-tr="Arşiv Doküman Yönetim Sistemi" data-en="Archive Document Management System">Arşiv Doküman Yönetim Sistemi</span>
+                  <span data-tr="Toplu Evrak Talep" data-en="Bulk Document Request">Toplu Evrak Talep</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <nav class="prx-steps" aria-label="Proje başlıkları">
+            <button type="button" data-go="1" style="--c:#1f6bd8"><b>1</b><span data-tr="Gümrük & Takip" data-en="Customs & Tracking">Gümrük & Takip</span></button>
+            <button type="button" data-go="2" style="--c:#0f9fb3"><b>2</b><span data-tr="Entegrasyon & Veri" data-en="Integration & Data">Entegrasyon & Veri</span></button>
+            <button type="button" data-go="3" style="--c:#6a4fd6"><b>3</b><span>RPA & OCR</span></button>
+            <button type="button" data-go="4" style="--c:#14935c"><b>4</b><span data-tr="Finans & Komisyon" data-en="Finance & Commission">Finans & Komisyon</span></button>
+            <button type="button" data-go="5" style="--c:#d9831a"><b>5</b><span data-tr="Arşiv & Doküman" data-en="Archive & Document">Arşiv & Doküman</span></button>
+            <span class="prx-progress"><i></i></span>
+          </nav>
         </div>
       </section>
 
@@ -779,11 +991,12 @@
       <footer><button class="xp-xray-toggle" id="systemXrayToggle" type="button" aria-pressed="false"><span></span><b aria-hidden="true">↕</b></button><p data-tr="Platformun işlevsel yapısını özetleyen görselleştirme." data-en="A visual summary of the platform’s functional structure.">Platformun işlevsel yapısını özetleyen görselleştirme.</p></footer>
     </div>
   </dialog>
-  <script src="script.js?v=0037242a7c"></script>
+  <script src="script.js?v=8ca39b0d3f"></script>
   <script src="experience.js?v=543e4a4563"></script>
   <script src="aycube-slide.js?v=53caccac73"></script>
   <script src="isbirligi-slide.js?v=8070de0d94"></script>
   <script src="ozel-projeler-slide.js?v=8302c24dcc"></script>
+  <script src="projeler-akis-slide.js?v=55316a6a79"></script>
   <script type="module" src="supalan-3d.js?v=885ac32251"></script>
 
 </body>
