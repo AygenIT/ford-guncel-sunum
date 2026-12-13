@@ -128,7 +128,7 @@
   function clearMapTimers() { mapTimers.forEach(clearTimeout); mapTimers = []; }
   function hideMap(immediate = false) {
     const run = ++mapRun;
-    clearMapTimers(); romaniaGrid.inert = false;
+    clearMapTimers(); if (romaniaGrid) romaniaGrid.inert = false;
     if (overlay.hidden) return;
     const restore = overlay.contains(document.activeElement);
     overlay.classList.remove("is-showing","is-focused");
@@ -147,7 +147,7 @@
     const run = ++mapRun;
     renderMap(); overlay.hidden = false;
     overlay.querySelector(".xp-map-content").scrollTop = 0;
-    romaniaGrid.inert = true;
+    if (romaniaGrid) romaniaGrid.inert = true;
     requestAnimationFrame(() => { if (run === mapRun) overlay.classList.add("is-showing"); });
     if (!reducedMotion.matches) mapTimers.push(setTimeout(() => { if (run === mapRun) overlay.classList.add("is-focused"); },1000));
     q("#operationMapContinue").focus({preventScroll:true});
@@ -160,12 +160,12 @@
     pendingIndex=null;lastSlideIndex=index;
     if(index===7){
       hideChapter(true);
-      if((changed||requested)&&!reducedMotion.matches&&!document.hidden)showMap();
+      /* 2026-12-13: harita artık Romanya slaytının kendi açılış sahnesi (romanya-akis-slide.js) */
     }else{
       hideMap(true);showChapter(index);
     }
   }
-  q("#operationMapReplay").addEventListener("click",showMap);
+  q("#operationMapReplay")?.addEventListener("click",showMap);
   q("#operationMapContinue").addEventListener("click",()=>hideMap());
   // Harita açıkken "ileri" önce Romanya sayfasına geçer, 9. slayta atlamaz.
   q("#nextBtn")?.addEventListener("click",event=>{if(!overlay.hidden){hideMap();event.preventDefault();event.stopImmediatePropagation();}},true);
