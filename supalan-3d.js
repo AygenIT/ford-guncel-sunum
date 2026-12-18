@@ -314,8 +314,9 @@ function createApp() {
     hud.append(el); tags.push({ el, obj: t.rig.tractor, dy: 7, life: 3.6 });
   }
   const anchors = {
-    gate: new THREE.Vector3(4, 7.5, 71), guard: new THREE.Vector3(-10, 4.5, 69), bays: new THREE.Vector3(19, 4.5, -12),
+    gate: new THREE.Vector3(4, 11, 71), guard: new THREE.Vector3(-10, 4.5, 69), bays: new THREE.Vector3(19, 4.5, -12),
     sign: new THREE.Vector3(-63, 21, 75), yard: new THREE.Vector3(30, 5, 20), warehouse: new THREE.Vector3(-50, 16, 0),
+    exit: new THREE.Vector3(47, 5.5, 22),
   };
   const labels = [...slide.querySelectorAll("[data-sp3d-label]")].map(el => ({ el, p: anchors[el.dataset.sp3dLabel] }));
   const cards = [...slide.querySelectorAll("[data-sp3d-anchor]")].map((el, i) => {
@@ -363,8 +364,35 @@ function createApp() {
     }
   }
 
-  /* ---------- Kamera: fotoğraftaki gibi güneybatıdan drone açısı ---------- */
-  const cam = { az: -0.58, el: 0.6, r: 340, dragAz: 0, dragEl: 0, zoom: 1 };
+  /* ---------- Kamera: sinematik çekimler (2026-12-18) ----------
+   * intro = fotoğraftaki gibi güneybatıdan drone açısı; gate = kapı/plaka kamerası yakın plan;
+   * bays = bekleme cepleri; fly0 = giriş uçuşunun başladığı yüksek/uzak nokta.
+   * supalan-akis.js "supalan:shot" olayı gönderir; kamera vinç (crane) yayıyla yeni çekime uçar. */
+  const SHOTS = {
+    fly0: { tx: -30, ty: 0, tz: -20, az: -1.75, el: 1.22, r: 900, fov: 26 },
+    intro: { tx: -18, ty: 0, tz: 4, az: -0.58, el: 0.6, r: 340, fov: 30 },
+    gate: { tx: -11, ty: 3, tz: 71, az: 0.78, el: 0.3, r: 112, fov: 34 },
+    bays: { tx: 22, ty: 0, tz: 4, az: 0.34, el: 0.6, r: 205, fov: 32 },
+  };
+  const KEYS = ["tx", "ty", "tz", "az", "el", "r", "fov"];
+  const first = window.__sp3dShot || { name: "intro" };
+  const cur = { ...(SHOTS[first.name] || SHOTS.intro) };
+  let shotName = first.name in SHOTS ? first.name : "intro", tween = null;
+  const cam = { dragAz: 0, dragEl: 0, zoom: 1 };
+  const easeIO = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  function goShot(name, fly) {
+    const to = SHOTS[name]; if (!to) return;
+    if (fly && name === "intro") Object.assign(cur, SHOTS.fly0);
+    const from = { ...cur };
+    // en kısa yoldan dön
+    while (to.az - from.az > Math.PI) from.az += Math.PI * 2;
+    while (from.az - to.az > Math.PI) from.az -= Math.PI * 2;
+    const far = Math.max(from.r, to.r);
+    tween = { from, to, t: 0, dur: reduced ? 0.01 : (fly ? 3.4 : 2.7), lift: fly ? 0 : Math.min(160, far * 0.55), rise: fly ? 0 : 0.2 };
+    shotName = name; cam.dragAz = 0; cam.dragEl = 0; cam.zoom = 1;
+  }
+  document.addEventListener("supalan:shot", e => goShot(e.detail?.name, e.detail?.fly));
+  if (first.fly) goShot(first.name, true);
   let drag = null;
   host.addEventListener("pointerdown", e => { drag = { x: e.clientX, y: e.clientY, az: cam.dragAz, el: cam.dragEl }; host.setPointerCapture(e.pointerId); host.classList.add("is-dragging"); });
   host.addEventListener("pointermove", e => { if (!drag) return; cam.dragAz = drag.az - (e.clientX - drag.x) * 0.005; cam.dragEl = THREE.MathUtils.clamp(drag.el + (e.clientY - drag.y) * 0.003, -0.3, 0.45); });
@@ -387,10 +415,22 @@ function createApp() {
     raf = requestAnimationFrame(frame);
     const dt = Math.min(0.05, (now - (t0 || now)) / 1000); t0 = now; elapsed += dt;
     if (!reduced) step(dt);
-    const az = cam.az + cam.dragAz + (reduced ? 0 : Math.sin(elapsed * 0.05) * 0.1);
-    const el = THREE.MathUtils.clamp(cam.el + cam.dragEl + Math.sin(elapsed * 0.08) * 0.015, 0.2, 1.2);
-    const r = cam.r * cam.zoom * (Wd / Hd < 1.3 ? 1.35 : 1);
-    camera.position.set(target.x + Math.sin(az) * Math.cos(el) * r, Math.sin(el) * r, target.z + Math.cos(az) * Math.cos(el) * r);
+    let lift = 0, rise = 0, settle = 1;
+    if (tween) {
+      tween.t = Math.min(1, tween.t + dt / tween.dur);
+      const e = easeIO(tween.t), arc = Math.sin(Math.PI * tween.t);
+      for (const k of KEYS) cur[k] = tween.from[k] + (tween.to[k] - tween.from[k]) * e;
+      lift = arc * tween.lift; rise = arc * tween.rise; settle = tween.t;
+      if (tween.t >= 1) tween = null;
+    }
+    // çekim içinde yavaş sinematik kayma (yakın planlarda daha sakin)
+    const close = shotName !== "intro", amp = reduced ? 0 : (close ? 0.07 : 0.1) * settle;
+    const az = cur.az + cam.dragAz + Math.sin(elapsed * (close ? 0.09 : 0.05)) * amp;
+    const el = THREE.MathUtils.clamp(cur.el + rise + cam.dragEl + Math.sin(elapsed * 0.08) * 0.015, 0.12, 1.3);
+    const r = (cur.r + lift) * cam.zoom * (Wd / Hd < 1.3 ? 1.35 : 1) * (close && !reduced ? 1 - 0.035 * Math.sin(elapsed * 0.11) * settle : 1);
+    target.set(cur.tx, cur.ty, cur.tz);
+    if (Math.abs(camera.fov - cur.fov) > 0.01) { camera.fov = cur.fov; camera.updateProjectionMatrix(); }
+    camera.position.set(target.x + Math.sin(az) * Math.cos(el) * r, target.y + Math.sin(el) * r, target.z + Math.cos(az) * Math.cos(el) * r);
     camera.lookAt(target);
     renderer.render(scene, camera);
     updateOverlays(dt);

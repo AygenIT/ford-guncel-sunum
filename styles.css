@@ -5180,13 +5180,13 @@ body.has-open-lightbox .app{pointer-events:none}
   filter:drop-shadow(0 9px 16px rgba(6,43,95,.09));
 }
 .closing-brand-row img:nth-child(2){max-width:200px}
-.closing-brand-row img:nth-child(4){max-width:150px}
+.closing-brand-row img:nth-child(3){max-width:150px}
 
 @media(min-width:1121px) and (max-height:850px){
   .closing-brand-row{gap:24px;margin-top:13px}
   .closing-brand-row img{height:48px;max-width:160px}
   .closing-brand-row img:nth-child(2){max-width:120px}
-  .closing-brand-row img:nth-child(4){max-width:132px}
+  .closing-brand-row img:nth-child(3){max-width:132px}
 }
 
 @media(max-width:720px){
@@ -5198,7 +5198,7 @@ body.has-open-lightbox .app{pointer-events:none}
   }
   .closing-brand-row img{height:43px;max-width:145px}
   .closing-brand-row img:nth-child(2){max-width:105px}
-  .closing-brand-row img:nth-child(4){max-width:115px}
+  .closing-brand-row img:nth-child(3){max-width:115px}
 }
 
 /* V37 — viewport guardrails for projectors, tablets and narrow landscape screens. */
